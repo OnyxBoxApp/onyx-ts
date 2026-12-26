@@ -1,14 +1,12 @@
 # Onyx TS
 
-> New. Windows test still running.
-
 Turns TypeScript into JavaScript. One file, 121 KB, nothing to install.
 
 ```bash
 node onyx-ts.mjs src --outDir out
 ```
 
-It runs anywhere Node does. A faster Mac version is coming to the releases page.
+It runs anywhere Node does. There's also a faster Mac version on the [releases page](https://github.com/OnyxBoxApp/onyx-ts/releases). It isn't signed with Apple, so your Mac may warn you first.
 
 ## It converts. It doesn't check.
 
@@ -38,6 +36,8 @@ Times moved around between runs because the Mac was busy. esbuild also bundles, 
 It never writes into the folder your source is in, and never puts two sources in one output. If the output folder already has a file with the same name, it's replaced.
 
 It ends with 0 if every file was converted, and 3 if some weren't.
+
+The [tests](tests) run on Windows, Linux and Mac, on Node 20 and 24.
 
 ## Use it from code
 
